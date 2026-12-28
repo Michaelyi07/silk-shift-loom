@@ -1,0 +1,12 @@
+{
+  "name": "silk-shift-replay",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "devDependencies": {
+    "playwright": "1.64.0"
+  }
+}

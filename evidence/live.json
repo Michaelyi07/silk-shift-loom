@@ -1,0 +1,163 @@
+{
+  "phase": "play",
+  "state": {
+    "f": 1,
+    "lane": 4,
+    "d": {
+      "name": "七梭夜织",
+      "rate": 36,
+      "period": 204,
+      "volley": [
+        0,
+        26,
+        78,
+        96,
+        124,
+        158
+      ],
+      "spindles": [
+        {
+          "x": 246,
+          "y": 142,
+          "delay": 36
+        },
+        {
+          "x": 344,
+          "y": 142,
+          "delay": 66
+        },
+        {
+          "x": 442,
+          "y": 142,
+          "delay": 18
+        },
+        {
+          "x": 540,
+          "y": 142,
+          "delay": 0
+        },
+        {
+          "x": 638,
+          "y": 142,
+          "delay": 48
+        },
+        {
+          "x": 736,
+          "y": 142,
+          "delay": 78
+        },
+        {
+          "x": 834,
+          "y": 142,
+          "delay": 30
+        }
+      ],
+      "lane": 3,
+      "shieldY": 329,
+      "playerY": 527,
+      "speed": 4,
+      "charge": 54
+    },
+    "over": "",
+    "hits": 0,
+    "ready": 0,
+    "cut": 0,
+    "hurt": 0,
+    "cue": "梭位 05",
+    "bullets": [
+      {
+        "lane": 3,
+        "y": 146,
+        "id": "4-1"
+      }
+    ],
+    "log": [
+      {
+        "scene": "play",
+        "frame": 1,
+        "lane": 4,
+        "kind": "fire",
+        "id": "4-1"
+      }
+    ],
+    "threads": [
+      {
+        "live": true,
+        "shield": true,
+        "fired": 0,
+        "blocked": 0,
+        "through": 0,
+        "flash": 0,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": true,
+        "fired": 0,
+        "blocked": 0,
+        "through": 0,
+        "flash": 0,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": true,
+        "fired": 0,
+        "blocked": 0,
+        "through": 0,
+        "flash": 0,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": true,
+        "fired": 1,
+        "blocked": 0,
+        "through": 0,
+        "flash": 0,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": true,
+        "fired": 0,
+        "blocked": 0,
+        "through": 0,
+        "flash": 0,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": true,
+        "fired": 0,
+        "blocked": 0,
+        "through": 0,
+        "flash": 0,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": true,
+        "fired": 0,
+        "blocked": 0,
+        "through": 0,
+        "flash": 0,
+        "cutAt": null
+      }
+    ]
+  },
+  "record": [
+    {
+      "scene": "play",
+      "frame": 1,
+      "ms": 28,
+      "key": "ArrowRight",
+      "down": true,
+      "target": 5,
+      "result": "梭位 05"
+    }
+  ],
+  "paused": true,
+  "engine": "3.90.0",
+  "canvas": true
+}

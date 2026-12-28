@@ -1,0 +1,105 @@
+{
+  "phase": "play",
+  "state": {
+    "f": 18,
+    "lane": 4,
+    "d": {
+      "name": "七梭夜织",
+      "rate": 36,
+      "period": 204,
+      "volley": [
+        0,
+        26,
+        78,
+        96,
+        124,
+        158
+      ],
+      "spindles": [
+        {
+          "x": 246,
+          "y": 142,
+          "delay": 36
+        },
+        {
+          "x": 344,
+          "y": 142,
+          "delay": 66
+        },
+        {
+          "x": 442,
+          "y": 142,
+          "delay": 18
+        },
+        {
+          "x": 540,
+          "y": 142,
+          "delay": 0
+        },
+        {
+          "x": 638,
+          "y": 142,
+          "delay": 48
+        },
+        {
+          "x": 736,
+          "y": 142,
+          "delay": 78
+        },
+        {
+          "x": 834,
+          "y": 142,
+          "delay": 30
+        }
+      ],
+      "lane": 3,
+      "shieldY": 329,
+      "playerY": 527,
+      "speed": 4,
+      "charge": 54
+    },
+    "over": "",
+    "cue": "收到 Z · 第 5 道"
+  },
+  "record": [
+    {
+      "scene": "play",
+      "frame": 4,
+      "ms": 111,
+      "key": "ArrowRight",
+      "down": true,
+      "target": 5,
+      "result": "收到 ArrowRight · 第 5 道"
+    },
+    {
+      "scene": "play",
+      "frame": 13,
+      "ms": 361,
+      "key": "ArrowRight",
+      "down": false,
+      "target": 5,
+      "result": "收到 Z · 第 5 道"
+    },
+    {
+      "scene": "play",
+      "frame": 13,
+      "ms": 361,
+      "key": "Z",
+      "down": true,
+      "target": 5,
+      "result": "收到 Z · 第 5 道"
+    },
+    {
+      "scene": "play",
+      "frame": 13,
+      "ms": 361,
+      "key": "Z",
+      "down": false,
+      "target": 5,
+      "result": "收到 Z · 第 5 道"
+    }
+  ],
+  "paused": false,
+  "engine": "3.90.0",
+  "canvas": true
+}

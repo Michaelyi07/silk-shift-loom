@@ -1,0 +1,142 @@
+{
+  "at": "2026-12-28T07:25:25.956Z",
+  "browser": "161.0.8219.4",
+  "node": "v22.23.1",
+  "checks": [
+    {
+      "name": "runtime",
+      "actual": [
+        "3.90.0",
+        true
+      ],
+      "expected": [
+        "3.90.0",
+        true
+      ]
+    },
+    {
+      "name": "W4 early cut rejected",
+      "actual": [
+        0,
+        true
+      ],
+      "expected": [
+        0,
+        true
+      ]
+    },
+    {
+      "name": "W3 one block",
+      "actual": [
+        1,
+        false,
+        0
+      ],
+      "expected": [
+        1,
+        false,
+        0
+      ]
+    },
+    {
+      "name": "W3 second crossed",
+      "actual": [
+        1,
+        330
+      ],
+      "expected": [
+        1,
+        330
+      ]
+    },
+    {
+      "name": "W5 loss",
+      "actual": [
+        "loss",
+        3,
+        [
+          119,
+          171,
+          189
+        ]
+      ],
+      "expected": [
+        "loss",
+        3,
+        [
+          119,
+          171,
+          189
+        ]
+      ]
+    },
+    {
+      "name": "loss clean reset",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "W4 cut",
+      "actual": [
+        false,
+        1,
+        true
+      ],
+      "expected": [
+        false,
+        1,
+        true
+      ]
+    },
+    {
+      "name": "W4 stopped over full cycle",
+      "actual": [
+        280,
+        2,
+        false,
+        true
+      ],
+      "expected": [
+        280,
+        2,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "W5 win",
+      "actual": [
+        "win",
+        7,
+        2,
+        491
+      ],
+      "expected": [
+        "win",
+        7,
+        2,
+        491
+      ]
+    },
+    {
+      "name": "win clean reset",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "live keyboard, clock, pause",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "W1 blur event freezes live clock",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "page errors",
+      "actual": [],
+      "expected": []
+    }
+  ]
+}

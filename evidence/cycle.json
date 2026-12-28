@@ -1,0 +1,959 @@
+{
+  "phase": "play",
+  "state": {
+    "f": 280,
+    "lane": 4,
+    "d": {
+      "name": "七梭夜织",
+      "rate": 36,
+      "period": 204,
+      "volley": [
+        0,
+        26,
+        78,
+        96,
+        124,
+        158
+      ],
+      "spindles": [
+        {
+          "x": 246,
+          "y": 142,
+          "delay": 36
+        },
+        {
+          "x": 344,
+          "y": 142,
+          "delay": 66
+        },
+        {
+          "x": 442,
+          "y": 142,
+          "delay": 18
+        },
+        {
+          "x": 540,
+          "y": 142,
+          "delay": 0
+        },
+        {
+          "x": 638,
+          "y": 142,
+          "delay": 48
+        },
+        {
+          "x": 736,
+          "y": 142,
+          "delay": 78
+        },
+        {
+          "x": 834,
+          "y": 142,
+          "delay": 30
+        }
+      ],
+      "lane": 3,
+      "shieldY": 329,
+      "playerY": 527,
+      "speed": 4,
+      "charge": 54
+    },
+    "over": "",
+    "hits": 0,
+    "ready": 246,
+    "cut": 3,
+    "hurt": 0,
+    "cue": "梭位 05",
+    "bullets": [
+      {
+        "lane": 5,
+        "y": 566,
+        "id": "6-4"
+      },
+      {
+        "lane": 2,
+        "y": 558,
+        "id": "3-6"
+      },
+      {
+        "lane": 6,
+        "y": 510,
+        "id": "7-6"
+      },
+      {
+        "lane": 1,
+        "y": 502,
+        "id": "2-5"
+      },
+      {
+        "lane": 0,
+        "y": 486,
+        "id": "1-6"
+      },
+      {
+        "lane": 2,
+        "y": 374,
+        "id": "3-7"
+      },
+      {
+        "lane": 1,
+        "y": 366,
+        "id": "2-6"
+      },
+      {
+        "lane": 6,
+        "y": 326,
+        "id": "7-7"
+      },
+      {
+        "lane": 0,
+        "y": 302,
+        "id": "1-7"
+      },
+      {
+        "lane": 2,
+        "y": 270,
+        "id": "3-8"
+      },
+      {
+        "lane": 6,
+        "y": 222,
+        "id": "7-8"
+      },
+      {
+        "lane": 0,
+        "y": 198,
+        "id": "1-8"
+      },
+      {
+        "lane": 1,
+        "y": 182,
+        "id": "2-7"
+      }
+    ],
+    "log": [
+      {
+        "scene": "play",
+        "frame": 1,
+        "lane": 4,
+        "kind": "fire",
+        "id": "4-1"
+      },
+      {
+        "scene": "play",
+        "frame": 19,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-1"
+      },
+      {
+        "scene": "play",
+        "frame": 27,
+        "lane": 4,
+        "kind": "fire",
+        "id": "4-2"
+      },
+      {
+        "scene": "play",
+        "frame": 31,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-1"
+      },
+      {
+        "scene": "play",
+        "frame": 37,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-1"
+      },
+      {
+        "scene": "play",
+        "frame": 45,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-2"
+      },
+      {
+        "scene": "play",
+        "frame": 47,
+        "lane": 4,
+        "kind": "block",
+        "id": "4-1"
+      },
+      {
+        "scene": "play",
+        "frame": 49,
+        "lane": 5,
+        "kind": "fire",
+        "id": "5-1"
+      },
+      {
+        "scene": "play",
+        "frame": 57,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-2"
+      },
+      {
+        "scene": "play",
+        "frame": 63,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-2"
+      },
+      {
+        "scene": "play",
+        "frame": 65,
+        "lane": 3,
+        "kind": "block",
+        "id": "3-1"
+      },
+      {
+        "scene": "play",
+        "frame": 67,
+        "lane": 2,
+        "kind": "fire",
+        "id": "2-1"
+      },
+      {
+        "scene": "play",
+        "frame": 73,
+        "lane": 4,
+        "kind": "pass",
+        "id": "4-2"
+      },
+      {
+        "scene": "play",
+        "frame": 75,
+        "lane": 4,
+        "kind": "cut"
+      },
+      {
+        "scene": "play",
+        "frame": 75,
+        "lane": 5,
+        "kind": "fire",
+        "id": "5-2"
+      },
+      {
+        "scene": "play",
+        "frame": 77,
+        "lane": 7,
+        "kind": "block",
+        "id": "7-1"
+      },
+      {
+        "scene": "play",
+        "frame": 79,
+        "lane": 6,
+        "kind": "fire",
+        "id": "6-1"
+      },
+      {
+        "scene": "play",
+        "frame": 83,
+        "lane": 1,
+        "kind": "block",
+        "id": "1-1"
+      },
+      {
+        "scene": "play",
+        "frame": 91,
+        "lane": 3,
+        "kind": "pass",
+        "id": "3-2"
+      },
+      {
+        "scene": "play",
+        "frame": 93,
+        "lane": 2,
+        "kind": "fire",
+        "id": "2-2"
+      },
+      {
+        "scene": "play",
+        "frame": 95,
+        "lane": 5,
+        "kind": "block",
+        "id": "5-1"
+      },
+      {
+        "scene": "play",
+        "frame": 97,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-3"
+      },
+      {
+        "scene": "play",
+        "frame": 103,
+        "lane": 7,
+        "kind": "pass",
+        "id": "7-2"
+      },
+      {
+        "scene": "play",
+        "frame": 105,
+        "lane": 6,
+        "kind": "fire",
+        "id": "6-2"
+      },
+      {
+        "scene": "play",
+        "frame": 109,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-3"
+      },
+      {
+        "scene": "play",
+        "frame": 109,
+        "lane": 1,
+        "kind": "pass",
+        "id": "1-2"
+      },
+      {
+        "scene": "play",
+        "frame": 113,
+        "lane": 2,
+        "kind": "block",
+        "id": "2-1"
+      },
+      {
+        "scene": "play",
+        "frame": 115,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-3"
+      },
+      {
+        "scene": "play",
+        "frame": 115,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-4"
+      },
+      {
+        "scene": "play",
+        "frame": 121,
+        "lane": 5,
+        "kind": "pass",
+        "id": "5-2"
+      },
+      {
+        "scene": "play",
+        "frame": 125,
+        "lane": 6,
+        "kind": "block",
+        "id": "6-1"
+      },
+      {
+        "scene": "play",
+        "frame": 127,
+        "lane": 5,
+        "kind": "fire",
+        "id": "5-3"
+      },
+      {
+        "scene": "play",
+        "frame": 127,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-4"
+      },
+      {
+        "scene": "play",
+        "frame": 133,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-4"
+      },
+      {
+        "scene": "play",
+        "frame": 137,
+        "lane": 5,
+        "kind": "cut"
+      },
+      {
+        "scene": "play",
+        "frame": 139,
+        "lane": 2,
+        "kind": "pass",
+        "id": "2-2"
+      },
+      {
+        "scene": "play",
+        "frame": 143,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-5"
+      },
+      {
+        "scene": "play",
+        "frame": 143,
+        "lane": 3,
+        "kind": "pass",
+        "id": "3-3"
+      },
+      {
+        "scene": "play",
+        "frame": 145,
+        "lane": 2,
+        "kind": "fire",
+        "id": "2-3"
+      },
+      {
+        "scene": "play",
+        "frame": 151,
+        "lane": 6,
+        "kind": "pass",
+        "id": "6-2"
+      },
+      {
+        "scene": "play",
+        "frame": 155,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-5"
+      },
+      {
+        "scene": "play",
+        "frame": 155,
+        "lane": 7,
+        "kind": "pass",
+        "id": "7-3"
+      },
+      {
+        "scene": "play",
+        "frame": 157,
+        "lane": 6,
+        "kind": "fire",
+        "id": "6-3"
+      },
+      {
+        "scene": "play",
+        "frame": 161,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-5"
+      },
+      {
+        "scene": "play",
+        "frame": 161,
+        "lane": 1,
+        "kind": "pass",
+        "id": "1-3"
+      },
+      {
+        "scene": "play",
+        "frame": 161,
+        "lane": 3,
+        "kind": "pass",
+        "id": "3-4"
+      },
+      {
+        "scene": "play",
+        "frame": 163,
+        "lane": 2,
+        "kind": "fire",
+        "id": "2-4"
+      },
+      {
+        "scene": "play",
+        "frame": 173,
+        "lane": 5,
+        "kind": "pass",
+        "id": "5-3"
+      },
+      {
+        "scene": "play",
+        "frame": 173,
+        "lane": 7,
+        "kind": "pass",
+        "id": "7-4"
+      },
+      {
+        "scene": "play",
+        "frame": 175,
+        "lane": 6,
+        "kind": "fire",
+        "id": "6-4"
+      },
+      {
+        "scene": "play",
+        "frame": 177,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-6"
+      },
+      {
+        "scene": "play",
+        "frame": 179,
+        "lane": 1,
+        "kind": "pass",
+        "id": "1-4"
+      },
+      {
+        "scene": "play",
+        "frame": 189,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-6"
+      },
+      {
+        "scene": "play",
+        "frame": 189,
+        "lane": 3,
+        "kind": "pass",
+        "id": "3-5"
+      },
+      {
+        "scene": "play",
+        "frame": 191,
+        "lane": 2,
+        "kind": "fire",
+        "id": "2-5"
+      },
+      {
+        "scene": "play",
+        "frame": 191,
+        "lane": 2,
+        "kind": "pass",
+        "id": "2-3"
+      },
+      {
+        "scene": "play",
+        "frame": 192,
+        "lane": 6,
+        "kind": "cut"
+      },
+      {
+        "scene": "play",
+        "frame": 195,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-6"
+      },
+      {
+        "scene": "play",
+        "frame": 201,
+        "lane": 7,
+        "kind": "pass",
+        "id": "7-5"
+      },
+      {
+        "scene": "play",
+        "frame": 203,
+        "lane": 6,
+        "kind": "pass",
+        "id": "6-3"
+      },
+      {
+        "scene": "play",
+        "frame": 207,
+        "lane": 1,
+        "kind": "pass",
+        "id": "1-5"
+      },
+      {
+        "scene": "play",
+        "frame": 209,
+        "lane": 2,
+        "kind": "pass",
+        "id": "2-4"
+      },
+      {
+        "scene": "play",
+        "frame": 221,
+        "lane": 6,
+        "kind": "pass",
+        "id": "6-4"
+      },
+      {
+        "scene": "play",
+        "frame": 223,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-7"
+      },
+      {
+        "scene": "play",
+        "frame": 223,
+        "lane": 3,
+        "kind": "pass",
+        "id": "3-6"
+      },
+      {
+        "scene": "play",
+        "frame": 225,
+        "lane": 2,
+        "kind": "fire",
+        "id": "2-6"
+      },
+      {
+        "scene": "play",
+        "frame": 235,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-7"
+      },
+      {
+        "scene": "play",
+        "frame": 235,
+        "lane": 7,
+        "kind": "pass",
+        "id": "7-6"
+      },
+      {
+        "scene": "play",
+        "frame": 237,
+        "lane": 2,
+        "kind": "pass",
+        "id": "2-5"
+      },
+      {
+        "scene": "play",
+        "frame": 241,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-7"
+      },
+      {
+        "scene": "play",
+        "frame": 241,
+        "lane": 1,
+        "kind": "pass",
+        "id": "1-6"
+      },
+      {
+        "scene": "play",
+        "frame": 249,
+        "lane": 3,
+        "kind": "fire",
+        "id": "3-8"
+      },
+      {
+        "scene": "play",
+        "frame": 261,
+        "lane": 7,
+        "kind": "fire",
+        "id": "7-8"
+      },
+      {
+        "scene": "play",
+        "frame": 267,
+        "lane": 1,
+        "kind": "fire",
+        "id": "1-8"
+      },
+      {
+        "scene": "play",
+        "frame": 269,
+        "lane": 3,
+        "kind": "pass",
+        "id": "3-7"
+      },
+      {
+        "scene": "play",
+        "frame": 271,
+        "lane": 2,
+        "kind": "fire",
+        "id": "2-7"
+      },
+      {
+        "scene": "play",
+        "frame": 271,
+        "lane": 2,
+        "kind": "pass",
+        "id": "2-6"
+      }
+    ],
+    "threads": [
+      {
+        "live": true,
+        "shield": false,
+        "fired": 8,
+        "blocked": 1,
+        "through": 5,
+        "flash": 105,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": false,
+        "fired": 7,
+        "blocked": 1,
+        "through": 5,
+        "flash": 135,
+        "cutAt": null
+      },
+      {
+        "live": true,
+        "shield": false,
+        "fired": 8,
+        "blocked": 1,
+        "through": 6,
+        "flash": 87,
+        "cutAt": null
+      },
+      {
+        "live": false,
+        "shield": false,
+        "fired": 2,
+        "blocked": 1,
+        "through": 1,
+        "flash": 69,
+        "cutAt": 75
+      },
+      {
+        "live": false,
+        "shield": false,
+        "fired": 3,
+        "blocked": 1,
+        "through": 2,
+        "flash": 117,
+        "cutAt": 137
+      },
+      {
+        "live": false,
+        "shield": false,
+        "fired": 4,
+        "blocked": 1,
+        "through": 3,
+        "flash": 147,
+        "cutAt": 192
+      },
+      {
+        "live": true,
+        "shield": false,
+        "fired": 8,
+        "blocked": 1,
+        "through": 5,
+        "flash": 99,
+        "cutAt": null
+      }
+    ]
+  },
+  "record": [
+    {
+      "scene": "play",
+      "frame": 75,
+      "ms": 2083,
+      "key": "Z",
+      "down": true,
+      "target": 4,
+      "result": "切断 04 号源"
+    },
+    {
+      "scene": "play",
+      "frame": 75,
+      "ms": 2083,
+      "key": "Z",
+      "down": false,
+      "target": 4,
+      "result": "切断 04 号源"
+    },
+    {
+      "scene": "play",
+      "frame": 94,
+      "ms": 2611,
+      "key": "ArrowLeft",
+      "down": true,
+      "target": 3,
+      "result": "梭位 03"
+    },
+    {
+      "scene": "play",
+      "frame": 94,
+      "ms": 2611,
+      "key": "ArrowLeft",
+      "down": false,
+      "target": 3,
+      "result": "梭位 03"
+    },
+    {
+      "scene": "play",
+      "frame": 127,
+      "ms": 3528,
+      "key": "ArrowRight",
+      "down": true,
+      "target": 4,
+      "result": "梭位 04"
+    },
+    {
+      "scene": "play",
+      "frame": 127,
+      "ms": 3528,
+      "key": "ArrowRight",
+      "down": false,
+      "target": 4,
+      "result": "梭位 04"
+    },
+    {
+      "scene": "play",
+      "frame": 132,
+      "ms": 3667,
+      "key": "ArrowRight",
+      "down": true,
+      "target": 5,
+      "result": "梭位 05"
+    },
+    {
+      "scene": "play",
+      "frame": 132,
+      "ms": 3667,
+      "key": "ArrowRight",
+      "down": false,
+      "target": 5,
+      "result": "梭位 05"
+    },
+    {
+      "scene": "play",
+      "frame": 137,
+      "ms": 3806,
+      "key": "Z",
+      "down": true,
+      "target": 5,
+      "result": "切断 05 号源"
+    },
+    {
+      "scene": "play",
+      "frame": 137,
+      "ms": 3806,
+      "key": "Z",
+      "down": false,
+      "target": 5,
+      "result": "切断 05 号源"
+    },
+    {
+      "scene": "play",
+      "frame": 148,
+      "ms": 4111,
+      "key": "ArrowLeft",
+      "down": true,
+      "target": 4,
+      "result": "梭位 04"
+    },
+    {
+      "scene": "play",
+      "frame": 148,
+      "ms": 4111,
+      "key": "ArrowLeft",
+      "down": false,
+      "target": 4,
+      "result": "梭位 04"
+    },
+    {
+      "scene": "play",
+      "frame": 181,
+      "ms": 5028,
+      "key": "ArrowRight",
+      "down": true,
+      "target": 5,
+      "result": "梭位 05"
+    },
+    {
+      "scene": "play",
+      "frame": 181,
+      "ms": 5028,
+      "key": "ArrowRight",
+      "down": false,
+      "target": 5,
+      "result": "梭位 05"
+    },
+    {
+      "scene": "play",
+      "frame": 187,
+      "ms": 5194,
+      "key": "ArrowRight",
+      "down": true,
+      "target": 6,
+      "result": "梭位 06"
+    },
+    {
+      "scene": "play",
+      "frame": 187,
+      "ms": 5194,
+      "key": "ArrowRight",
+      "down": false,
+      "target": 6,
+      "result": "梭位 06"
+    },
+    {
+      "scene": "play",
+      "frame": 192,
+      "ms": 5333,
+      "key": "Z",
+      "down": true,
+      "target": 6,
+      "result": "切断 06 号源"
+    },
+    {
+      "scene": "play",
+      "frame": 192,
+      "ms": 5333,
+      "key": "Z",
+      "down": false,
+      "target": 6,
+      "result": "切断 06 号源"
+    },
+    {
+      "scene": "play",
+      "frame": 195,
+      "ms": 5417,
+      "key": "ArrowLeft",
+      "down": true,
+      "target": 5,
+      "result": "梭位 05"
+    },
+    {
+      "scene": "play",
+      "frame": 195,
+      "ms": 5417,
+      "key": "ArrowLeft",
+      "down": false,
+      "target": 5,
+      "result": "梭位 05"
+    },
+    {
+      "scene": "play",
+      "frame": 205,
+      "ms": 5694,
+      "key": "ArrowLeft",
+      "down": true,
+      "target": 4,
+      "result": "梭位 04"
+    },
+    {
+      "scene": "play",
+      "frame": 205,
+      "ms": 5694,
+      "key": "ArrowLeft",
+      "down": false,
+      "target": 4,
+      "result": "梭位 04"
+    },
+    {
+      "scene": "play",
+      "frame": 273,
+      "ms": 7583,
+      "key": "ArrowRight",
+      "down": true,
+      "target": 5,
+      "result": "梭位 05"
+    },
+    {
+      "scene": "play",
+      "frame": 273,
+      "ms": 7583,
+      "key": "ArrowRight",
+      "down": false,
+      "target": 5,
+      "result": "梭位 05"
+    }
+  ],
+  "paused": false,
+  "engine": "3.90.0",
+  "canvas": true
+}

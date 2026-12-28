@@ -1,0 +1,77 @@
+2026-12-28T15:24:51.077460+08:00 reference node --test
+TAP version 13
+# Subtest: W2 bound both sides and staggered launches
+ok 1 - W2 bound both sides and staggered launches
+  ---
+  duration_ms: 6.7034
+  type: 'test'
+  ...
+# Subtest: W3 first blocked, second through and contrary oracle rejected
+ok 2 - W3 first blocked, second through and contrary oracle rejected
+  ---
+  duration_ms: 3.2444
+  type: 'test'
+  ...
+# Subtest: W4 premature, recharge boundary and double cut
+ok 3 - W4 premature, recharge boundary and double cut
+  ---
+  duration_ms: 1.4579
+  type: 'test'
+  ...
+# Subtest: W4 stop before scheduled shot and preserve bullets in flight
+ok 4 - W4 stop before scheduled shot and preserve bullets in flight
+  ---
+  duration_ms: 6.2008
+  type: 'test'
+  ...
+# Subtest: W5 third hit freezes, no old events on restart
+ok 5 - W5 third hit freezes, no old events on restart
+  ---
+  duration_ms: 4.4374
+  type: 'test'
+  ...
+# Subtest: W5 seven cuts from default layout
+ok 6 - W5 seven cuts from default layout
+  ---
+  duration_ms: 34.9202
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3145.2644
+
+2026-12-28T15:24:57.607843+08:00 reference npm ci --offline --no-fund --no-audit
+
+added 2 packages in 6s
+
+2026-12-28T15:25:18.550403+08:00 reference node replay.mjs
+OK runtime ["3.90.0",true]
+OK W4 early cut rejected [0,true]
+OK W3 one block [1,false,0]
+OK W3 second crossed [1,330]
+OK W5 loss ["loss",3,[119,171,189]]
+OK loss clean reset true
+OK W4 cut [false,1,true]
+OK W4 stopped over full cycle [280,2,false,true]
+OK W5 win ["win",7,2,491]
+OK win clean reset true
+OK live keyboard, clock, pause true
+OK W1 blur event freezes live clock true
+OK page errors []
+Evidence runs/1798442719596/ 161.0.8219.4
+
+reference node serve.mjs 4111
+2026-12-28T15:25:27.411778+08:00 reference node ../../../../smoke.mjs http://127.0.0.1:4111 reference 15162
+play 3.90.0 18 护结尚在 · 等待首弹 4 []
+
+starter node serve.mjs 4112
+2026-12-28T15:25:45.986911+08:00 starter node ../../../../smoke.mjs http://127.0.0.1:4112 starter 15162
+play 3.90.0 18 收到 Z · 第 5 道 4 []
+
+2026-12-28T15:25:49.354239+08:00 verified
